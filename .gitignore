@@ -1,12 +1,22 @@
+# Dependencies
+node_modules/
+*/node_modules/
+frontend/node_modules/
+backend/node_modules/
+
+# Production build outputs
+dist/
+build/
+frontend/dist/
+
 # Environment / secrets
 .env
 .env.local
 .env.development
 .env.production
 .env.*.local
-server/.env
-client/.env
-client/.env.local
+backend/.env
+frontend/.env
 
 # Logs
 *.log
