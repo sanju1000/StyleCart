@@ -24,6 +24,14 @@ app.use(cors());
 app.use(express.json());
 
 // Mount routes
+app.get('/', (req, res) => {
+  res.send('StyleCart API is running smoothly.');
+});
+
+app.get('/api/health', (req, res) => {
+  res.json({ status: 'ok', time: new Date().toISOString() });
+});
+
 app.use('/api/auth', authRoutes);
 app.use('/api/products', productRoutes);
 app.use('/api/categories', categoryRoutes);
